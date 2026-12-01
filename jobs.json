@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:32:40.517Z",
+ "updated": "2026-12-01T04:23:43.356Z",
  "jobs": [
   {
    "title": "Creative Lead, Design",
@@ -171,19 +171,6 @@
    "firstSeen": "2026-10-09"
   },
   {
-   "title": "Senior Product Designer, Design Systems",
-   "company": "Discord",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8846330002",
-   "location": "San Francisco Bay Area",
-   "discipline": "Design systems",
-   "fit": false,
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": "",
-   "posted": "2026-09-30",
-   "firstSeen": "2026-10-02"
-  },
-  {
    "title": "Senior,  Design to Build Product Manager - ERP",
    "company": "Anduril",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5247427007?gh_jid=5247427007",
@@ -264,10 +251,10 @@
   {
    "title": "Senior Product Designer, Design Systems",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5129637007?gh_jid=5129637007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210843007?gh_jid=5210843007",
+   "location": "Seattle, Washington, United States",
    "discipline": "Design systems",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -277,10 +264,10 @@
   {
    "title": "Senior Product Designer, Design Systems",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210843007?gh_jid=5210843007",
-   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5129637007?gh_jid=5129637007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Design systems",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -370,14 +357,14 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 200,
+   "open": 192,
    "design": 6,
    "kept": 2
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2598,
+   "open": 2601,
    "design": 12,
    "kept": 9
   },
@@ -391,21 +378,21 @@
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 30,
-   "design": 3,
+   "open": 29,
+   "design": 2,
    "kept": 0
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "open": 140,
+   "open": 134,
    "design": 8,
    "kept": 0
   },
   {
    "company": "GoFundMe",
    "ats": "greenhouse",
-   "open": 25,
+   "open": 27,
    "design": 1,
    "kept": 1
   },
@@ -433,7 +420,7 @@
   {
    "company": "ngrok",
    "ats": "greenhouse",
-   "open": 4,
+   "open": 7,
    "design": 0,
    "kept": 0
   },
@@ -447,14 +434,14 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 149,
+   "open": 150,
    "design": 2,
    "kept": 2
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 165,
+   "open": 166,
    "design": 6,
    "kept": 0
   },
@@ -468,7 +455,7 @@
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 58,
+   "open": 55,
    "design": 0,
    "kept": 0
   },
@@ -482,7 +469,7 @@
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "open": 85,
+   "open": 86,
    "design": 0,
    "kept": 0
   },
