@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:12:58.720Z",
+ "updated": "2026-12-03T16:14:39.419Z",
  "jobs": [
   {
    "title": "Senior Brand Designer",
@@ -147,10 +147,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
-   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -160,10 +160,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
+   "location": "Washington, District of Columbia, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -377,35 +377,35 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2621,
+   "open": 2625,
    "design": 12,
    "kept": 9
   },
   {
    "company": "Boulevard",
    "ats": "greenhouse",
-   "open": 11,
+   "open": 12,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 30,
+   "open": 31,
    "design": 2,
    "kept": 0
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "open": 136,
+   "open": 135,
    "design": 9,
    "kept": 0
   },
   {
    "company": "GoFundMe",
    "ats": "greenhouse",
-   "open": 26,
+   "open": 28,
    "design": 1,
    "kept": 1
   },
@@ -419,7 +419,7 @@
   {
    "company": "Lightspark",
    "ats": "ashby",
-   "open": 8,
+   "open": 7,
    "design": 0,
    "kept": 0
   },
@@ -447,28 +447,28 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 149,
+   "open": 159,
    "design": 2,
    "kept": 2
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 166,
+   "open": 165,
    "design": 6,
    "kept": 0
   },
   {
    "company": "Seeq",
    "ats": "workable",
-   "open": 30,
+   "open": 31,
    "design": 0,
    "kept": 0
   },
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 53,
+   "open": 51,
    "design": 0,
    "kept": 0
   },
