@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:47:31.296Z",
+ "updated": "2026-12-05T21:41:07.055Z",
  "jobs": [
   {
    "title": "Lead UI Designer",
@@ -173,10 +173,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
-   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -186,10 +186,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
+   "location": "Washington, District of Columbia, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -396,14 +396,14 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 190,
+   "open": 191,
    "design": 6,
    "kept": 2
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2601,
+   "open": 2603,
    "design": 12,
    "kept": 9
   },
@@ -417,14 +417,14 @@
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 31,
+   "open": 32,
    "design": 2,
    "kept": 0
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "open": 135,
+   "open": 132,
    "design": 9,
    "kept": 0
   },
@@ -438,7 +438,7 @@
   {
    "company": "Lattice",
    "ats": "greenhouse",
-   "open": 5,
+   "open": 6,
    "design": 0,
    "kept": 0
   },
@@ -452,7 +452,7 @@
   {
    "company": "Linear",
    "ats": "ashby",
-   "open": 31,
+   "open": 30,
    "design": 1,
    "kept": 1
   },
@@ -473,7 +473,7 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 168,
+   "open": 171,
    "design": 2,
    "kept": 2
   },
@@ -487,7 +487,7 @@
   {
    "company": "Seeq",
    "ats": "workable",
-   "open": 31,
+   "open": 33,
    "design": 0,
    "kept": 0
   },
@@ -508,7 +508,7 @@
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "open": 82,
+   "open": 81,
    "design": 0,
    "kept": 0
   },
