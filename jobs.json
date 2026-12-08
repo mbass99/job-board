@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:36:20.335Z",
+ "updated": "2026-12-08T03:18:57.911Z",
  "jobs": [
   {
    "title": "Lead UI Designer",
@@ -173,10 +173,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
-   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -186,10 +186,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
+   "location": "Washington, District of Columbia, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -290,10 +290,10 @@
   {
    "title": "Senior Product Designer, Design Systems",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210843007?gh_jid=5210843007",
-   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5129637007?gh_jid=5129637007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Design systems",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -303,10 +303,10 @@
   {
    "title": "Senior Product Designer, Design Systems",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5129637007?gh_jid=5129637007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210843007?gh_jid=5210843007",
+   "location": "Seattle, Washington, United States",
    "discipline": "Design systems",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -403,28 +403,28 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2601,
+   "open": 2605,
    "design": 12,
    "kept": 9
   },
   {
    "company": "Boulevard",
    "ats": "greenhouse",
-   "open": 11,
+   "open": 12,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 32,
+   "open": 31,
    "design": 2,
    "kept": 0
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "open": 132,
+   "open": 137,
    "design": 9,
    "kept": 0
   },
@@ -438,22 +438,22 @@
   {
    "company": "Lattice",
    "ats": "greenhouse",
-   "open": 4,
+   "open": 5,
    "design": 0,
    "kept": 0
   },
   {
    "company": "Lightspark",
    "ats": "ashby",
-   "open": 7,
+   "open": 8,
    "design": 0,
    "kept": 0
   },
   {
    "company": "Linear",
    "ats": "ashby",
-   "open": 30,
-   "design": 1,
+   "open": 31,
+   "design": 2,
    "kept": 1
   },
   {
@@ -473,14 +473,14 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 171,
+   "open": 175,
    "design": 2,
    "kept": 2
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 162,
+   "open": 163,
    "design": 10,
    "kept": 2
   },
@@ -494,7 +494,7 @@
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 49,
+   "open": 50,
    "design": 0,
    "kept": 0
   },
@@ -508,7 +508,7 @@
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "open": 81,
+   "open": 84,
    "design": 0,
    "kept": 0
   },
