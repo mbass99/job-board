@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-08T03:18:57.911Z",
+ "updated": "2026-12-09T00:30:49.923Z",
  "jobs": [
+  {
+   "title": "Product Marketing Manager, Expressive Design",
+   "company": "Figma",
+   "url": "https://boards.greenhouse.io/figma/jobs/6281209004?gh_jid=6281209004",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "discipline": "Leadership",
+   "fit": false,
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": "",
+   "posted": "2026-12-08",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "title": "Sr. Motion Designer, Brand (Contract) ",
+   "company": "Suno",
+   "url": "https://jobs.ashbyhq.com/suno/08748a49-febe-4966-8f4d-a3834db3001e",
+   "location": "NYC; Remote",
+   "discipline": "Brand & visual",
+   "fit": false,
+   "type": "Contract",
+   "workplace": "On-site",
+   "salary": "$75 – $120 per hour",
+   "posted": "2026-12-08",
+   "firstSeen": "2026-12-09"
+  },
   {
    "title": "Lead UI Designer",
    "company": "Scopely",
@@ -119,19 +145,6 @@
    "firstSeen": "2026-11-06"
   },
   {
-   "title": "Senior Product Designer, Ads",
-   "company": "Reddit",
-   "url": "https://job-boards.greenhouse.io/reddit/jobs/8201913",
-   "location": "Remote - United States",
-   "discipline": "Product & UX",
-   "fit": true,
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": "",
-   "posted": "2026-11-06",
-   "firstSeen": "2026-11-06"
-  },
-  {
    "title": "Director, Product Design",
    "company": "GoFundMe",
    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8274780",
@@ -238,10 +251,10 @@
   {
    "title": "Senior Product Designer, Space",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5230760007?gh_jid=5230760007",
-   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5227607007?gh_jid=5227607007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -251,10 +264,10 @@
   {
    "title": "Senior Product Designer, Space",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5227607007?gh_jid=5227607007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5230760007?gh_jid=5230760007",
+   "location": "Seattle, Washington, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -396,42 +409,42 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 191,
+   "open": 185,
    "design": 6,
    "kept": 2
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2605,
+   "open": 2627,
    "design": 12,
    "kept": 9
   },
   {
    "company": "Boulevard",
    "ats": "greenhouse",
-   "open": 12,
+   "open": 11,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 31,
+   "open": 29,
    "design": 2,
    "kept": 0
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "open": 137,
-   "design": 9,
+   "open": 141,
+   "design": 10,
    "kept": 0
   },
   {
    "company": "GoFundMe",
    "ats": "greenhouse",
-   "open": 27,
+   "open": 28,
    "design": 1,
    "kept": 1
   },
@@ -466,21 +479,21 @@
   {
    "company": "Nova Credit",
    "ats": "greenhouse",
-   "open": 6,
+   "open": 5,
    "design": 0,
    "kept": 0
   },
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 175,
-   "design": 2,
-   "kept": 2
+   "open": 177,
+   "design": 1,
+   "kept": 1
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 163,
+   "open": 164,
    "design": 10,
    "kept": 2
   },
@@ -494,8 +507,8 @@
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 50,
-   "design": 0,
+   "open": 51,
+   "design": 1,
    "kept": 0
   },
   {
@@ -508,7 +521,7 @@
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "open": 84,
+   "open": 81,
    "design": 0,
    "kept": 0
   },
