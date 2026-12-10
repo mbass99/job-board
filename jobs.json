@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-09T00:30:49.923Z",
+ "updated": "2026-12-10T04:52:08.223Z",
  "jobs": [
+  {
+   "title": "Director, Product Management - Design Systems",
+   "company": "Figma",
+   "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
+   "location": "San Francisco, CA • New York, NY • United States",
+   "discipline": "Leadership",
+   "fit": false,
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": "",
+   "posted": "2026-12-09",
+   "firstSeen": "2026-12-10"
+  },
   {
    "title": "Product Marketing Manager, Expressive Design",
    "company": "Figma",
@@ -106,32 +119,6 @@
    "firstSeen": "2026-11-16"
   },
   {
-   "title": "Lead Program Manager, Design",
-   "company": "Airbnb",
-   "url": "https://careers.airbnb.com/positions/8355483?gh_jid=8355483",
-   "location": "United States ",
-   "discipline": "Leadership",
-   "fit": true,
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": "",
-   "posted": "2026-11-11",
-   "firstSeen": "2026-11-11"
-  },
-  {
-   "title": "Senior Program Manager, Design",
-   "company": "Airbnb",
-   "url": "https://careers.airbnb.com/positions/8356141?gh_jid=8356141",
-   "location": "United States",
-   "discipline": "Leadership",
-   "fit": true,
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": "",
-   "posted": "2026-11-11",
-   "firstSeen": "2026-11-11"
-  },
-  {
    "title": "Senior Staff Brand Designer",
    "company": "Discord",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8933480002",
@@ -186,10 +173,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
+   "location": "Washington, District of Columbia, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -199,10 +186,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
-   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -301,32 +288,6 @@
    "firstSeen": "2026-10-02"
   },
   {
-   "title": "Senior Product Designer, Design Systems",
-   "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5129637007?gh_jid=5129637007",
-   "location": "Costa Mesa, California, United States",
-   "discipline": "Design systems",
-   "fit": true,
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": "",
-   "posted": "2026-08-12",
-   "firstSeen": "2026-11-20"
-  },
-  {
-   "title": "Senior Product Designer, Design Systems",
-   "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5210843007?gh_jid=5210843007",
-   "location": "Seattle, Washington, United States",
-   "discipline": "Design systems",
-   "fit": false,
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": "",
-   "posted": "2026-08-12",
-   "firstSeen": "2026-11-20"
-  },
-  {
    "title": "Director of Advanced Design ",
    "company": "Anduril",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209103007?gh_jid=5209103007",
@@ -409,21 +370,21 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 185,
-   "design": 6,
-   "kept": 2
+   "open": 182,
+   "design": 3,
+   "kept": 0
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2627,
-   "design": 12,
-   "kept": 9
+   "open": 2632,
+   "design": 10,
+   "kept": 8
   },
   {
    "company": "Boulevard",
    "ats": "greenhouse",
-   "open": 11,
+   "open": 12,
    "design": 1,
    "kept": 1
   },
@@ -437,8 +398,8 @@
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "open": 141,
-   "design": 10,
+   "open": 147,
+   "design": 11,
    "kept": 0
   },
   {
@@ -451,7 +412,7 @@
   {
    "company": "Lattice",
    "ats": "greenhouse",
-   "open": 5,
+   "open": 6,
    "design": 0,
    "kept": 0
   },
@@ -486,14 +447,14 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 177,
+   "open": 172,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 164,
+   "open": 165,
    "design": 10,
    "kept": 2
   },
@@ -507,7 +468,7 @@
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 51,
+   "open": 50,
    "design": 1,
    "kept": 0
   },
@@ -521,7 +482,7 @@
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "open": 81,
+   "open": 79,
    "design": 0,
    "kept": 0
   },
