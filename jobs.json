@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-11T06:55:27.817Z",
+ "updated": "2026-12-12T06:54:00.531Z",
  "jobs": [
+  {
+   "title": "Product Designer - Agent Auth",
+   "company": "WorkOS",
+   "url": "https://jobs.ashbyhq.com/workos/c15cd120-986e-4d9d-a66c-99ed7b389bf7",
+   "location": "United States & Canada",
+   "discipline": "Product & UX",
+   "fit": false,
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": "",
+   "posted": "2026-12-12",
+   "firstSeen": "2026-12-12"
+  },
   {
    "title": "Product Designer, FigJam",
    "company": "Figma",
@@ -186,10 +199,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
+   "location": "Washington, District of Columbia, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -199,10 +212,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
-   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -251,10 +264,10 @@
   {
    "title": "Senior Product Designer, Space",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5227607007?gh_jid=5227607007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5230760007?gh_jid=5230760007",
+   "location": "Seattle, Washington, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -264,10 +277,10 @@
   {
    "title": "Senior Product Designer, Space",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5230760007?gh_jid=5230760007",
-   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5227607007?gh_jid=5227607007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -383,14 +396,14 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 178,
+   "open": 179,
    "design": 3,
    "kept": 0
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2642,
+   "open": 2635,
    "design": 10,
    "kept": 8
   },
@@ -404,28 +417,28 @@
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 31,
+   "open": 28,
    "design": 2,
    "kept": 0
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "open": 150,
+   "open": 147,
    "design": 12,
    "kept": 0
   },
   {
    "company": "GoFundMe",
    "ats": "greenhouse",
-   "open": 29,
+   "open": 30,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Lattice",
    "ats": "greenhouse",
-   "open": 6,
+   "open": 7,
    "design": 0,
    "kept": 0
   },
@@ -439,7 +452,7 @@
   {
    "company": "Linear",
    "ats": "ashby",
-   "open": 31,
+   "open": 30,
    "design": 2,
    "kept": 1
   },
@@ -460,14 +473,14 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 176,
+   "open": 183,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 164,
+   "open": 160,
    "design": 11,
    "kept": 2
   },
@@ -481,7 +494,7 @@
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 49,
+   "open": 48,
    "design": 0,
    "kept": 0
   },
@@ -495,15 +508,15 @@
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "open": 78,
+   "open": 77,
    "design": 0,
    "kept": 0
   },
   {
    "company": "WorkOS",
    "ats": "ashby",
-   "open": 26,
-   "design": 0,
+   "open": 27,
+   "design": 1,
    "kept": 0
   }
  ]
