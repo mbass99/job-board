@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:47:21.906Z",
+ "updated": "2026-12-15T11:07:52.985Z",
  "jobs": [
   {
    "title": "Product Designer - Agent Auth",
@@ -199,10 +199,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
+   "location": "Washington, District of Columbia, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -212,10 +212,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
-   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -396,35 +396,35 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 178,
+   "open": 177,
    "design": 3,
    "kept": 0
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2634,
+   "open": 2627,
    "design": 10,
    "kept": 8
   },
   {
    "company": "Boulevard",
    "ats": "greenhouse",
-   "open": 11,
+   "open": 10,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 28,
+   "open": 27,
    "design": 2,
    "kept": 0
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "open": 146,
+   "open": 151,
    "design": 12,
    "kept": 0
   },
@@ -445,21 +445,21 @@
   {
    "company": "Lightspark",
    "ats": "ashby",
-   "open": 8,
+   "open": 7,
    "design": 0,
    "kept": 0
   },
   {
    "company": "Linear",
    "ats": "ashby",
-   "open": 30,
+   "open": 31,
    "design": 2,
    "kept": 1
   },
   {
    "company": "ngrok",
    "ats": "greenhouse",
-   "open": 7,
+   "open": 6,
    "design": 0,
    "kept": 0
   },
@@ -473,15 +473,15 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 183,
+   "open": 177,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 160,
-   "design": 11,
+   "open": 153,
+   "design": 8,
    "kept": 2
   },
   {
@@ -494,7 +494,7 @@
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 48,
+   "open": 47,
    "design": 0,
    "kept": 0
   },
@@ -508,7 +508,7 @@
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "open": 77,
+   "open": 76,
    "design": 0,
    "kept": 0
   },
