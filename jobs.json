@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T18:48:12.006Z",
+ "updated": "2026-12-18T18:35:49.258Z",
  "jobs": [
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
-   "location": "Boston, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
+   "location": "Seattle, Washington, United States",
    "discipline": "Product & UX",
    "fit": false,
    "type": "Full-time",
@@ -17,8 +17,8 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
-   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
+   "location": "Boston, Massachusetts, United States",
    "discipline": "Product & UX",
    "fit": false,
    "type": "Full-time",
@@ -36,7 +36,7 @@
    "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
-   "salary": "",
+   "salary": "$180K – $225K • Offers Equity",
    "posted": "2026-12-12",
    "firstSeen": "2026-12-12"
   },
@@ -264,10 +264,10 @@
   {
    "title": "Senior Product Designer, Space",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5227607007?gh_jid=5227607007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5230760007?gh_jid=5230760007",
+   "location": "Seattle, Washington, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -277,10 +277,10 @@
   {
    "title": "Senior Product Designer, Space",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5230760007?gh_jid=5230760007",
-   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5227607007?gh_jid=5227607007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -340,6 +340,19 @@
    "firstSeen": "2026-11-20"
   },
   {
+   "title": "Staff Product Designer, Presence",
+   "company": "Reddit",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8120566",
+   "location": "Remote - United States",
+   "discipline": "Product & UX",
+   "fit": true,
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": "",
+   "posted": "2026-08-10",
+   "firstSeen": "2026-12-18"
+  },
+  {
    "title": "Mobile Product Designer",
    "company": "Linear",
    "url": "https://jobs.ashbyhq.com/linear/eac7f181-d658-4943-9430-51bae2bcd110",
@@ -396,42 +409,42 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 178,
+   "open": 185,
    "design": 3,
    "kept": 0
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2628,
+   "open": 2633,
    "design": 12,
    "kept": 8
   },
   {
    "company": "Boulevard",
    "ats": "greenhouse",
-   "open": 10,
+   "open": 13,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 25,
+   "open": 23,
    "design": 2,
    "kept": 0
   },
   {
    "company": "Figma",
    "ats": "greenhouse",
-   "open": 157,
+   "open": 153,
    "design": 11,
    "kept": 0
   },
   {
    "company": "GoFundMe",
    "ats": "greenhouse",
-   "open": 32,
+   "open": 33,
    "design": 1,
    "kept": 1
   },
@@ -445,7 +458,7 @@
   {
    "company": "Lightspark",
    "ats": "ashby",
-   "open": 7,
+   "open": 6,
    "design": 0,
    "kept": 0
   },
@@ -473,14 +486,14 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 179,
-   "design": 0,
-   "kept": 0
+   "open": 176,
+   "design": 1,
+   "kept": 1
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 152,
+   "open": 153,
    "design": 8,
    "kept": 2
   },
@@ -508,7 +521,7 @@
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "open": 79,
+   "open": 83,
    "design": 0,
    "kept": 0
   },
