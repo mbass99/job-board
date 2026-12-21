@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T18:06:51.798Z",
+ "updated": "2026-12-21T21:55:30.988Z",
  "jobs": [
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
-   "location": "Boston, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
+   "location": "Seattle, Washington, United States",
    "discipline": "Product & UX",
    "fit": false,
    "type": "Full-time",
@@ -17,8 +17,8 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
-   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
+   "location": "Boston, Massachusetts, United States",
    "discipline": "Product & UX",
    "fit": false,
    "type": "Full-time",
@@ -212,10 +212,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
-   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -225,10 +225,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
+   "location": "Washington, District of Columbia, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -409,14 +409,14 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 190,
+   "open": 192,
    "design": 3,
    "kept": 0
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2644,
+   "open": 2645,
    "design": 12,
    "kept": 8
   },
@@ -451,7 +451,7 @@
   {
    "company": "Lattice",
    "ats": "greenhouse",
-   "open": 9,
+   "open": 8,
    "design": 0,
    "kept": 0
   },
@@ -465,7 +465,7 @@
   {
    "company": "Linear",
    "ats": "ashby",
-   "open": 32,
+   "open": 33,
    "design": 2,
    "kept": 1
   },
@@ -486,35 +486,35 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 175,
+   "open": 174,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 154,
+   "open": 157,
    "design": 8,
    "kept": 2
   },
   {
    "company": "Seeq",
    "ats": "workable",
-   "open": 31,
+   "open": 29,
    "design": 0,
    "kept": 0
   },
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 44,
+   "open": 45,
    "design": 0,
    "kept": 0
   },
   {
    "company": "Truemed",
    "ats": "ashby",
-   "open": 7,
+   "open": 6,
    "design": 0,
    "kept": 0
   },
