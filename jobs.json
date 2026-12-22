@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:55:30.988Z",
+ "updated": "2026-12-22T20:09:27.500Z",
  "jobs": [
   {
    "title": "Senior Product Designer, Mission Autonomy",
@@ -314,19 +314,6 @@
    "firstSeen": "2026-10-02"
   },
   {
-   "title": "Director of Advanced Design ",
-   "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5209103007?gh_jid=5209103007",
-   "location": "Costa Mesa, California, United States",
-   "discipline": "Leadership",
-   "fit": true,
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": "",
-   "posted": "2026-08-11",
-   "firstSeen": "2026-11-20"
-  },
-  {
    "title": "Senior Product Designer, ArsenalOS",
    "company": "Anduril",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5208229007?gh_jid=5208229007",
@@ -409,7 +396,7 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 192,
+   "open": 196,
    "design": 3,
    "kept": 0
   },
@@ -417,20 +404,20 @@
    "company": "Anduril",
    "ats": "greenhouse",
    "open": 2645,
-   "design": 12,
-   "kept": 8
+   "design": 11,
+   "kept": 7
   },
   {
    "company": "Boulevard",
    "ats": "greenhouse",
-   "open": 13,
+   "open": 12,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 23,
+   "open": 24,
    "design": 2,
    "kept": 0
   },
@@ -451,7 +438,7 @@
   {
    "company": "Lattice",
    "ats": "greenhouse",
-   "open": 8,
+   "open": 10,
    "design": 0,
    "kept": 0
   },
@@ -486,14 +473,14 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 174,
+   "open": 172,
    "design": 1,
    "kept": 1
   },
   {
    "company": "Scopely",
    "ats": "greenhouse",
-   "open": 157,
+   "open": 158,
    "design": 8,
    "kept": 2
   },
@@ -507,7 +494,7 @@
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 45,
+   "open": 44,
    "design": 0,
    "kept": 0
   },
