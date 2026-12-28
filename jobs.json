@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:41:04.900Z",
+ "updated": "2026-12-28T23:37:03.436Z",
  "jobs": [
   {
    "title": "Senior Product Designer",
@@ -390,19 +390,6 @@
    "salary": "",
    "posted": "2026-07-06",
    "firstSeen": "2026-11-20"
-  },
-  {
-   "title": "Lead Experiential Design Producer",
-   "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176659007?gh_jid=5176659007",
-   "location": "Costa Mesa, California, United States",
-   "discipline": "Other",
-   "fit": true,
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": "",
-   "posted": "2026-06-30",
-   "firstSeen": "2026-11-20"
   }
  ],
  "report": [
@@ -416,9 +403,9 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2646,
-   "design": 12,
-   "kept": 8
+   "open": 2642,
+   "design": 11,
+   "kept": 7
   },
   {
    "company": "Boulevard",
@@ -430,7 +417,7 @@
   {
    "company": "Discord",
    "ats": "greenhouse",
-   "open": 27,
+   "open": 26,
    "design": 2,
    "kept": 0
   },
@@ -465,14 +452,14 @@
   {
    "company": "Linear",
    "ats": "ashby",
-   "open": 30,
+   "open": 31,
    "design": 2,
    "kept": 1
   },
   {
    "company": "ngrok",
    "ats": "greenhouse",
-   "open": 6,
+   "open": 5,
    "design": 0,
    "kept": 0
   },
@@ -486,7 +473,7 @@
   {
    "company": "Reddit",
    "ats": "greenhouse",
-   "open": 170,
+   "open": 167,
    "design": 1,
    "kept": 1
   },
@@ -514,7 +501,7 @@
   {
    "company": "Truemed",
    "ats": "ashby",
-   "open": 6,
+   "open": 5,
    "design": 0,
    "kept": 0
   },
