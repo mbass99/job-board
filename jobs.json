@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:37:03.436Z",
+ "updated": "2026-12-29T21:01:41.820Z",
  "jobs": [
   {
    "title": "Senior Product Designer",
@@ -396,14 +396,14 @@
   {
    "company": "Airbnb",
    "ats": "greenhouse",
-   "open": 198,
+   "open": 196,
    "design": 3,
    "kept": 0
   },
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2642,
+   "open": 2641,
    "design": 11,
    "kept": 7
   },
@@ -494,7 +494,7 @@
   {
    "company": "Suno",
    "ats": "ashby",
-   "open": 44,
+   "open": 42,
    "design": 0,
    "kept": 0
   },
