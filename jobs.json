@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:44:05.152Z",
+ "updated": "2026-12-31T20:46:09.685Z",
  "jobs": [
   {
    "title": "Senior Product Designer",
@@ -17,8 +17,8 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
-   "location": "Seattle, Washington, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
+   "location": "Boston, Massachusetts, United States",
    "discipline": "Product & UX",
    "fit": false,
    "type": "Full-time",
@@ -30,8 +30,8 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007",
-   "location": "Boston, Massachusetts, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007",
+   "location": "Seattle, Washington, United States",
    "discipline": "Product & UX",
    "fit": false,
    "type": "Full-time",
@@ -225,10 +225,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
-   "location": "Costa Mesa, California, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
+   "location": "Washington, District of Columbia, United States",
    "discipline": "Product & UX",
-   "fit": true,
+   "fit": false,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -238,10 +238,10 @@
   {
    "title": "Senior Product Designer, Mission Autonomy",
    "company": "Anduril",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5261560007?gh_jid=5261560007",
-   "location": "Washington, District of Columbia, United States",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5158219007?gh_jid=5158219007",
+   "location": "Costa Mesa, California, United States",
    "discipline": "Product & UX",
-   "fit": false,
+   "fit": true,
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "",
@@ -403,7 +403,7 @@
   {
    "company": "Anduril",
    "ats": "greenhouse",
-   "open": 2640,
+   "open": 2637,
    "design": 11,
    "kept": 7
   },
@@ -445,7 +445,7 @@
   {
    "company": "Lightspark",
    "ats": "ashby",
-   "open": 6,
+   "open": 5,
    "design": 0,
    "kept": 0
   },
@@ -508,7 +508,7 @@
   {
    "company": "Vercel",
    "ats": "greenhouse",
-   "open": 81,
+   "open": 80,
    "design": 0,
    "kept": 0
   },
